@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.build/
+dist/
+.eggs/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+*.log
+
+# Data & models
+data/**/*.csv
+models/artifacts/*
+models/reports/*
+
+# macOS
+.DS_Store
+
+# VS Code workspace (keep repo .vscode/ committed but ignore local workspace storage)
+.vscode/*.code-workspace
+
+# IDEs
+.idea/
+
+# Python tooling
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+pip-wheel-metadata/
+__pypackages__/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Misc
+Thumbs.db
+tmp/
+
+# Docker
+*.log
+docker-compose.override.yml
